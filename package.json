@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-zorvy",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node that makes PDFs from your data with Zorvy templates",
 	"license": "MIT",
 	"homepage": "https://zorvy.app",
