@@ -1,0 +1,53 @@
+{
+	"name": "n8n-nodes-zorvy",
+	"version": "0.1.0",
+	"description": "n8n node that makes PDFs from your data with Zorvy templates",
+	"license": "MIT",
+	"homepage": "https://zorvy.app",
+	"keywords": [
+		"n8n-community-node-package",
+		"pdf",
+		"invoice",
+		"zorvy"
+	],
+	"author": {
+		"name": "Zorvy Digital Private Limited",
+		"email": "support@zorvy.app"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/zorvydigital/n8n-nodes-zorvy.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"lint": "n8n-node lint",
+		"format": "prettier --check .",
+		"test": "node --test test/*.test.mjs",
+		"check": "npm run format && npm run lint && npm run build && npm test",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/ZorvyApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Zorvy/Zorvy.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.6.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
